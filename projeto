@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Projeto Tropicália Acessível"
+git branch -M main
+git remote add origin https://github.com/seu-usuario/tropicalia-acessivel.git
+git push -u origin main
